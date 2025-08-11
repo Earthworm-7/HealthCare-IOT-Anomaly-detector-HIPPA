@@ -1,0 +1,61 @@
+# Core Flask Dependencies
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-CORS
+Werkzeug
+
+# Machine Learning & Data Processing (ENHANCED FOR PHASE 7)
+scikit-learn
+pandas
+numpy
+scipy
+joblib
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Security & Encryption
+cryptography
+bcrypt
+PyJWT
+
+# Database
+SQLAlchemy
+psycopg2-binary
+alembic
+
+# Utilities
+python-dotenv
+requests
+schedule
+gunicorn
+
+# Development & Testing
+pytest
+pytest-flask
+pytest-cov
+black
+flake8
+
+# Logging & Monitoring
+structlog
+colorlog
+
+# Date/Time Handling
+python-dateutil
+pytz
+
+# Additional ML Libraries for Advanced Features
+imbalanced-learn
+xgboost
+lightgbm
+
+# Optional: Real-time Features
+flask-socketio  
+
+# Optional: Advanced Visualization
+dash           
+bokeh          

@@ -1,0 +1,27 @@
+Healthcare IoT Project Backup
+Created: 2025-07-30 04:25:17
+Source: /home/prajwal/Desktop/Project
+Items backed up: 13
+
+Files and directories included:
+  • app/
+  • database/
+  • data/
+  • templates/
+  • tests/
+  • docs/
+  • run.py
+  • config.py
+  • requirements.txt
+  • setup_project.py
+  • add_sample_devices.py
+  • .env.template
+  • README.md
+
+Restoration Instructions:
+1. Extract or copy all files to a new directory
+2. Navigate to the directory
+3. Install requirements: pip install -r requirements.txt
+4. Run the application: python run.py
+
+Note: This backup includes your current Phase 7 working system.
